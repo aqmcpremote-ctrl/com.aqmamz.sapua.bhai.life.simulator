@@ -2,40 +2,33 @@
   "apps": [
  
     {
-      "name": "Pizza Delivery Sim OL",
-      "packageName": "com.delivery.pidzaa.rydx",
-      "targetAsin": "B0GJ3BDYQ5",
-      "storeUrl": "https://www.amazon.com/Pizza-Delivery-Simulator-Food-Bike/dp/B0GJ3BDYQ5",
-      "rewardedVideoURL": "https://files.catbox.moe/x6mgat.mp4"
-    },
-  
-    {
-      "name": "Car Driving Simulator OL",
-      "packageName": "com.dts.car.driving.simulator",
-      "targetAsin": "B0GFNKG9XL",
-      "storeUrl": "https://www.amazon.com/OL-Games-Driving-Simulator-Game/dp/B0GFNKG9XL",
-      "rewardedVideoURL": "https://files.catbox.moe/6bmh8p.mp4"
-    },
-    {
-      "name": "Pizza Delivery Sim OL",
-      "packageName": "com.delivery.pidzaa.rydx",
-      "targetAsin": "B0GJ3BDYQ5",
-      "storeUrl": "https://www.amazon.com/Pizza-Delivery-Simulator-Food-Bike/dp/B0GJ3BDYQ5",
-      "rewardedVideoURL": "https://files.catbox.moe/0ybmu4.mp4"
-    },
+      "name": "Puppy Sort",
+      "packageName": "com.aqmamz.puppy.sort.match.puzzle",
+      "targetAsin": "B0HPFF8K4J",
+      "storeUrl": "https://www.amazon.com/Puppy-Sort-Match-3-Puzzle/dp/B0HPFF8K4J",
+      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794827078/Puppy_sort_V4.mp4"
+    }, 
      {
-      "name": "Pizza Delivery Sim OL",
-      "packageName": "com.delivery.pidzaa.rydx",
-      "targetAsin": "B0GJ3BDYQ5",
-      "storeUrl": "https://www.amazon.com/Pizza-Delivery-Simulator-Food-Bike/dp/B0GJ3BDYQ5",
-      "rewardedVideoURL": "https://files.catbox.moe/yzskuk.mp4"
-    },
+      "name": "Football",
+      "packageName": "com.aqmamz.football.soccer.match",
+      "targetAsin": "B0HN257HRX",
+      "storeUrl": "https://www.amazon.com/Football-Game-Soccer-Match-Simulator/dp/B0HN257HRX",
+      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794826233/V1.mp4"
+    }, 
     {
-      "name": "AirPlane Simulator",
-      "packageName": "com.ikk.flight.pilot.airplane.games",
-      "targetAsin": "B0BFQPLZS1",
-      "storeUrl": "https://www.amazon.com/Airplane-Simulator-Landing-Adventure-Games/dp/B0BFQPLZS1",
-      "rewardedVideoURL": "https://files.catbox.moe/3750me.mp4"
+      "name": "Puppy Sort",
+      "packageName": "com.aqmamz.puppy.sort.match.puzzle",
+      "targetAsin": "B0HPFF8K4J",
+      "storeUrl": "https://www.amazon.com/Puppy-Sort-Match-3-Puzzle/dp/B0HPFF8K4J",
+      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794827081/Puppy_sort_V2.mp4"
+    }, 
+     {
+      "name": "Football",
+      "packageName": "com.aqmamz.football.soccer.match",
+      "targetAsin": "B0HN257HRX",
+      "storeUrl": "https://www.amazon.com/Football-Game-Soccer-Match-Simulator/dp/B0HN257HRX",
+      "rewardedVideoURL": "https://res.cloudinary.com/krkl30yw/video/upload/v1794827011/V2.mp4"
     }
+    
   ]
 }
